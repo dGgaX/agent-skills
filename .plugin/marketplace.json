@@ -1,0 +1,140 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "dGgaX"
+  },
+  "description": "Portable workflows for software engineering and project documentation.",
+  "plugins": [],
+  "skills": [
+    {
+      "name": "architecture-review",
+      "source": "./skills/architecture-review",
+      "description": "Find targeted architecture improvements, module boundaries and deeper interfaces in an existing codebase."
+    },
+    {
+      "name": "benchmark-checklist",
+      "source": "./skills/benchmark-checklist",
+      "description": "Validate performance comparisons, latency, throughput or resource measurements before drawing conclusions."
+    },
+    {
+      "name": "blast-radius",
+      "source": "./skills/blast-radius",
+      "description": "Check what a change might break outside the diff and verify the assumptions that make it safe."
+    },
+    {
+      "name": "code-review",
+      "source": "./skills/code-review",
+      "description": "Review a diff, branch or PR for concrete bugs, contract regressions, standards and specification adherence."
+    },
+    {
+      "name": "code-walkthrough",
+      "source": "./skills/code-walkthrough",
+      "description": "Explain how a subsystem works, how its parts cooperate, and why design choices were made, from real code and history."
+    },
+    {
+      "name": "correct",
+      "source": "./skills/correct",
+      "description": "Turn recurring coding mistakes or repeated corrections into durable, testable project safeguards."
+    },
+    {
+      "name": "decision-log",
+      "source": "./skills/decision-log",
+      "description": "Keep auditable notes for a large migration or multi-phase task, with evidence and decision checkpoints."
+    },
+    {
+      "name": "diagnosing-bugs",
+      "source": "./skills/diagnosing-bugs",
+      "description": "Structured diagnosis of hard bugs or performance regressions, or when explicitly asked to use the diagnosing-bugs workflow. Do not trigger for trivial fixes or routine questions."
+    },
+    {
+      "name": "domain-modeling",
+      "source": "./skills/domain-modeling",
+      "description": "Clarify domain terminology, state, invariants and durable architecture decisions using glossary and ADR entries."
+    },
+    {
+      "name": "engineering-principles",
+      "source": "./skills/engineering-principles",
+      "description": "Consult relevant reviewed engineering principles for reliability, maintainability, concurrency, tests or architecture decisions."
+    },
+    {
+      "name": "grilling",
+      "source": "./skills/grilling",
+      "description": "Stress-test a proposed design or requirement through focused decision questions before implementation."
+    },
+    {
+      "name": "handoff",
+      "source": "./skills/handoff",
+      "description": "Create a compact continuation note for a fresh agent or later session."
+    },
+    {
+      "name": "icm-workflow",
+      "source": "./skills/icm-workflow",
+      "description": "Run a multi-step development task with explicit stage contracts, narrowly scoped context, verifiable handoffs and checkpoints. Use for explicit $icm-workflow, complex changes, or resuming a staged workflow."
+    },
+    {
+      "name": "plan-eng-review",
+      "source": "./skills/plan-eng-review",
+      "description": "Review a nontrivial engineering plan for scope, architecture, flows, edge cases and verification before implementation."
+    },
+    {
+      "name": "ponytail",
+      "source": "./skills/ponytail",
+      "description": "Choose the smallest complete, readable coding solution; reuse existing code and avoid unnecessary dependencies or speculative architecture. Invoke for overengineering, simplification or explicit $ponytail."
+    },
+    {
+      "name": "prototype",
+      "source": "./skills/prototype",
+      "description": "Build a clearly disposable prototype to resolve a UI interaction or logic/state design question."
+    },
+    {
+      "name": "release-check",
+      "source": "./skills/release-check",
+      "description": "Prepare a release or PR readiness report with exact revision, testing evidence, changelog and deployment/rollback risks."
+    },
+    {
+      "name": "research-notes",
+      "source": "./skills/research-notes",
+      "description": "Investigate a technical question using primary sources and capture a dated, cited project note."
+    },
+    {
+      "name": "tdd",
+      "source": "./skills/tdd",
+      "description": "Implement a feature or fix a bug test-first using a small failing regression, then make it pass."
+    },
+    {
+      "name": "technical-writing",
+      "source": "./skills/technical-writing",
+      "description": "Write or review clear technical documentation, README, how-to, agent instructions or PR descriptions."
+    },
+    {
+      "name": "test-audit",
+      "source": "./skills/test-audit",
+      "description": "Audit tests for meaningful, independent behavioral coverage, redundancy, brittleness and gaps."
+    },
+    {
+      "name": "to-spec",
+      "source": "./skills/to-spec",
+      "description": "Turn an agreed conversation or plan into a concise implementation specification with verifiable acceptance criteria."
+    },
+    {
+      "name": "to-tickets",
+      "source": "./skills/to-tickets",
+      "description": "Break a spec into independently verifiable vertical tasks with explicit dependency edges."
+    },
+    {
+      "name": "toolkit-check",
+      "source": "./skills/toolkit-check",
+      "description": "Ein read-only Funktionstest für die Skill-Erkennung des gemeinsamen Codex Toolkits. Nur verwenden, wenn der Nutzer ausdrücklich toolkit-check aufruft oder die Toolkit-Skill-Anbindung testen möchte."
+    },
+    {
+      "name": "verification-plan",
+      "source": "./skills/verification-plan",
+      "description": "Design or maintain a project-specific safe reproducible verification procedure for actual observable app behavior."
+    },
+    {
+      "name": "wiki-maintenance",
+      "source": "./skills/wiki-maintenance",
+      "description": "Maintain a repository-local project wiki: ingest approved evidence, answer from cited pages, or check and repair knowledge drift."
+    }
+  ]
+}
