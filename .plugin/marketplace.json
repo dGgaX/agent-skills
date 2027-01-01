@@ -97,6 +97,11 @@
       "description": "Investigate a technical question using primary sources and capture a dated, cited project note."
     },
     {
+      "name": "task-continuity",
+      "source": "./skills/task-continuity",
+      "description": "Keep multi-step agent tasks resumable across context condensation, interruptions and handoffs using durable checkpoints and verified progress. Use for long coding tasks, migrations, bulk file operations, or when an agent repeats steps or loses the original goal."
+    },
+    {
       "name": "tdd",
       "source": "./skills/tdd",
       "description": "Implement a feature or fix a bug test-first using a small failing regression, then make it pass."
