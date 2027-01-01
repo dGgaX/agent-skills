@@ -1,6 +1,6 @@
 # agent-skills
 
-26 portable skills for planning, building, reviewing and documenting software.
+27 portable skills for planning, building, reviewing and documenting software.
 Each [skill](skills/) contains a `SKILL.md` and any supporting files it needs.
 
 ## Install one skill
@@ -16,7 +16,7 @@ cd agent-skills
 
 From the repository root, run the following in a shell with GNU `sha256sum`.
 On macOS, use `shasum -a 256 -c SHA256SUMS` for the first command.
-A clean checkout with LF line endings should report 117 successful checks.
+A clean checkout with LF line endings should report 119 successful checks.
 
 ```sh
 sha256sum -c SHA256SUMS
@@ -48,7 +48,7 @@ activation differently.
 
 Register `github:dGgaX/agent-skills` as a marketplace in a client that supports
 [standalone skill entries](https://github.com/OpenHands/software-agent-sdk/blob/de083aaac0ffa744f25bca5ff09adcd10b892a57/openhands-sdk/openhands/sdk/marketplace/types.py).
-The [manifest](.plugin/marketplace.json) lists 26 local skill directories and
+The [manifest](.plugin/marketplace.json) lists 27 local skill directories and
 no plugins. To inspect the catalog from the repository root with Python 3.12
 and `openhands-sdk==1.73.1` installed, run the following.
 
@@ -82,6 +82,7 @@ for entry in market.skills:
 | [prototype](skills/prototype/SKILL.md) | Test a design question with a disposable prototype. |
 | [release-check](skills/release-check/SKILL.md) | Check release evidence, remaining risks and rollback options. |
 | [research-notes](skills/research-notes/SKILL.md) | Document a technical finding with dated primary sources. |
+| [task-continuity](skills/task-continuity/SKILL.md) | Preserve task goals and verified progress across context compression and interruptions. |
 | [tdd](skills/tdd/SKILL.md) | Drive a change with a failing test and a focused fix. |
 | [technical-writing](skills/technical-writing/SKILL.md) | Write or review technical guides and pull requests. |
 | [test-audit](skills/test-audit/SKILL.md) | Find coverage gaps, brittle tests and redundant checks. |
@@ -90,6 +91,20 @@ for entry in market.skills:
 | [toolkit-check](skills/toolkit-check/SKILL.md) | Check skill discovery with a fixed response in German. |
 | [verification-plan](skills/verification-plan/SKILL.md) | Define a safe, reproducible way to verify user-visible behavior. |
 | [wiki-maintenance](skills/wiki-maintenance/SKILL.md) | Maintain a project wiki and check its claims against sources. |
+
+## Continuity for small local models
+
+Enable `task-continuity` for the agent profile used for multi-step work.
+Skill discovery alone does not guarantee that it is reloaded after a context
+reset. Add this short instruction to the profile's persistent instructions
+or the target project's `AGENTS.md`:
+
+> For multi-step tasks, use task-continuity. Before each new batch or after
+> context loss, read the active .agent-state/TASK.md checkpoint if it exists.
+> Verify completed steps and continue from the next unchecked step.
+
+Keep checkpoints local; do not include them in commits or publish them unless
+explicitly requested.
 
 ## Portability and licenses
 
